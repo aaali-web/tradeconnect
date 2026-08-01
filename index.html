@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TradeConnect — Find Trusted Trades Near You</title>
+  <meta name="description" content="Connect with verified plumbers, roofers, HVAC technicians, electricians and more in your area. Read reviews, check availability, and book local pros." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Favicon (replace with your logo later) -->
+  <!-- <link rel="icon" type="image/png" href="assets/favicon.png" /> -->
+</head>
+<body>
+
+  <!-- ── SKIP LINK (accessibility) ── -->
+  <a href="#main" class="sr-only">Skip to main content</a>
+
+  <!-- ══════════════ NAVBAR ══════════════ -->
+  <header>
+    <nav class="navbar" aria-label="Main navigation">
+      <div class="container">
+
+        <a href="/" class="nav-logo" aria-label="TradeConnect home">
+          <!-- Swap this text for your logo image once ready:
+          <img src="assets/logo.png" alt="TradeConnect" class="logo-img" />
+          -->
+          TradeConnect
+          <span class="badge">CA</span>
+        </a>
+
+        <div class="nav-search" role="search">
+          <div class="input-wrap">
+            <span class="icon" aria-hidden="true">🔍</span>
+            <input
+              type="search"
+              placeholder="Plumber, HVAC, Roofer..."
+              aria-label="Search for a trade"
+            />
+          </div>
+          <div class="input-wrap">
+            <span class="icon" aria-hidden="true">📍</span>
+            <input
+              type="text"
+              placeholder="City or postal code"
+              aria-label="Your location"
+            />
+          </div>
+          <button class="btn btn-primary" aria-label="Search">Search</button>
+        </div>
+
+        <div class="nav-actions">
+          <button class="btn btn-ghost">Browse All</button>
+          <button class="btn btn-primary">List Your Business</button>
+        </div>
+
+      </div>
+    </nav>
+  </header>
+
+  <!-- ══════════════ MAIN ══════════════ -->
+  <main id="main">
+
+    <!-- ── HERO ── -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container">
+
+        <p class="hero-eyebrow">
+          Ottawa <span>·</span> Gatineau <span>·</span> Surrounding Areas
+        </p>
+
+        <h1 id="hero-heading">
+          Find Trusted Trades<br />
+          <span class="gradient">In Your Area</span>
+        </h1>
+
+        <p>
+          Connect with verified plumbers, roofers, HVAC techs, electricians
+          and more — all in your neighbourhood.
+        </p>
+
+        <!-- Hero search -->
+        <div class="hero-search" role="search" aria-label="Find local tradespeople">
+          <div class="input-wrap">
+            <span class="icon" aria-hidden="true">🔍</span>
+            <input
+              type="search"
+              placeholder="What service do you need?"
+              aria-label="Service type"
+            />
+          </div>
+          <div class="input-wrap">
+            <span class="icon" aria-hidden="true">📍</span>
+            <input
+              type="text"
+              placeholder="Your city or postal code"
+              aria-label="Your location"
+              autocomplete="postal-code"
+            />
+          </div>
+          <button class="btn btn-primary btn-lg">Find Pros →</button>
+        </div>
+
+        <!-- Stats -->
+        <div class="hero-stats" aria-label="Platform statistics">
+          <div class="stat-item">
+            <div class="stat-value">2,400+</div>
+            <div class="stat-label">Verified Pros</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">15,000+</div>
+            <div class="stat-label">Jobs Completed</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">4.8 ★</div>
+            <div class="stat-label">Avg Rating</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">Same Day</div>
+            <div class="stat-label">Availability</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ── CATEGORY QUICK LINKS ── -->
+    <section class="categories-section" aria-label="Browse by category">
+      <div class="container">
+        <div class="categories-scroll" role="list">
+          <button class="cat-pill active" role="listitem">⊞ All Trades</button>
+          <button class="cat-pill" role="listitem">💧 Plumbing</button>
+          <button class="cat-pill" role="listitem">🏠 Roofing</button>
+          <button class="cat-pill" role="listitem">🌡️ HVAC</button>
+          <button class="cat-pill" role="listitem">✨ Cleaning</button>
+          <button class="cat-pill" role="listitem">⚡ Electrician</button>
+          <button class="cat-pill" role="listitem">🎨 Painting</button>
+          <button class="cat-pill" role="listitem">🌿 Landscaping</button>
+          <button class="cat-pill" role="listitem">🪟 Windows</button>
+          <button class="cat-pill" role="listitem">🛁 Bathroom Reno</button>
+          <button class="cat-pill" role="listitem">🧱 Masonry</button>
+          <button class="cat-pill" role="listitem">🚪 Doors & Locks</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider" style="margin-top: 32px;"></div>
+
+    <!-- ── HOW IT WORKS ── -->
+    <section class="how-section" aria-labelledby="how-heading">
+      <div class="container">
+        <p class="section-eyebrow">Simple &amp; Fast</p>
+        <h2 class="section-title" id="how-heading">How TradeConnect Works</h2>
+        <p class="section-sub">Three steps to find the right professional for any job.</p>
+
+        <div class="steps-grid">
+
+          <div class="step-card">
+            <span class="step-icon" aria-hidden="true">🔍</span>
+            <p class="step-num">Step 01</p>
+            <h3 class="step-title">Search Your Area</h3>
+            <p class="step-desc">Enter your city or postal code to find verified pros nearby — including those who service surrounding areas like Gatineau, Kanata, or Casselman.</p>
+          </div>
+
+          <div class="step-card">
+            <span class="step-icon" aria-hidden="true">⭐</span>
+            <p class="step-num">Step 02</p>
+            <h3 class="step-title">Compare &amp; Review</h3>
+            <p class="step-desc">Browse star ratings, read real client reviews, check live availability, and compare pricing — all before making a single call.</p>
+          </div>
+
+          <div class="step-card">
+            <span class="step-icon" aria-hidden="true">📞</span>
+            <p class="step-num">Step 03</p>
+            <h3 class="step-title">Contact &amp; Book</h3>
+            <p class="step-desc">Send a quote request or call the tradesperson directly. Get your job done by a trusted, vetted local professional.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ PARTNERS BLOCK ══ -->
+
+    <!-- ── SPONSORED ── -->
+    <section class="partners-section" aria-labelledby="sponsored-heading">
+      <div class="container">
+
+        <div class="partners-header">
+          <p class="section-eyebrow" style="text-align:left; margin-bottom:10px;">Trusted Companies on TradeConnect</p>
+          <h2 class="section-title" id="sponsored-heading" style="text-align:left; margin-bottom:6px;">Featured &amp; Registered Partners</h2>
+          <p style="font-size:14px; color:var(--text-2);">Verified businesses ready to serve your area.</p>
+        </div>
+
+        <!-- Sponsored label -->
+        <div style="display:flex; align-items:center; gap:10px; margin-bottom:18px;">
+          <span class="badge-tag badge-sponsored">★ SPONSORED</span>
+          <span class="badge-sub">Premium partners</span>
+        </div>
+
+        <div class="sponsored-grid">
+
+          <div class="sponsored-card" role="article" aria-label="Reliance Home Comfort - sponsored partner">
+            <div class="company-avatar" style="background:rgba(231,76,60,0.15); border-color:rgba(231,76,60,0.35); color:#E74C3C;">
+              <!-- Replace with: <img src="assets/logos/reliance.png" alt="Reliance Home Comfort" /> -->
+              RH
+            </div>
+            <div class="company-info">
+              <p class="company-name">Reliance Home Comfort</p>
+              <p class="company-cat">HVAC &amp; Plumbing</p>
+              <p class="company-tagline">Canada's #1 home services provider</p>
+              <p class="company-area">📍 Ottawa · Gatineau · Nationwide</p>
+            </div>
+          </div>
+
+          <div class="sponsored-card" role="article" aria-label="Mr. Rooter Plumbing - sponsored partner">
+            <div class="company-avatar" style="background:rgba(230,126,34,0.15); border-color:rgba(230,126,34,0.35); color:#E67E22;">MR</div>
+            <div class="company-info">
+              <p class="company-name">Mr. Rooter Plumbing</p>
+              <p class="company-cat">Plumbing</p>
+              <p class="company-tagline">24/7 emergency plumbing — no overtime charges</p>
+              <p class="company-area">📍 Ottawa · Nepean · Kanata</p>
+            </div>
+          </div>
+
+          <div class="sponsored-card" role="article" aria-label="Enercare - sponsored partner">
+            <div class="company-avatar" style="background:rgba(39,174,96,0.15); border-color:rgba(39,174,96,0.35); color:#27AE60;">EN</div>
+            <div class="company-info">
+              <p class="company-name">Enercare</p>
+              <p class="company-cat">HVAC &amp; Electrical</p>
+              <p class="company-tagline">Home comfort services &amp; protection plans</p>
+              <p class="company-area">📍 Ottawa · Eastern Ontario</p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- ── REGISTERED ── -->
+        <div class="registered-section">
+          <div style="display:flex; align-items:center; gap:10px; margin-bottom:18px;">
+            <span class="badge-tag badge-registered">✓ REGISTERED</span>
+            <span class="badge-sub">Verified local businesses</span>
+          </div>
+
+          <div class="logos-grid" role="list" aria-label="Registered local businesses">
+
+            <div class="logo-tile" role="listitem">
+              <div class="logo-avatar" style="background:rgba(59,130,246,0.15); color:#3B82F6;">OP</div>
+              <div>
+                <p class="logo-name">Ottawa Pro Plumb</p>
+                <p class="logo-cat">Plumbing</p>
+              </div>
+            </div>
+
+            <div class="logo-tile" role="listitem">
+              <div class="logo-avatar" style="background:rgba(139,92,246,0.15); color:#8B5CF6;">CC</div>
+              <div>
+                <p class="logo-name">CapCity Roofing</p>
+                <p class="logo-cat">Roofing</p>
+              </div>
+            </div>
+
+            <div class="logo-tile" role="listitem">
+              <div class="logo-avatar" style="background:rgba(16,185,129,0.15); color:#10B981;">CP</div>
+              <div>
+                <p class="logo-name">CleanPro Ottawa</p>
+                <p class="logo-cat">Cleaning</p>
+              </div>
+            </div>
+
+            <div class="logo-tile" role="listitem">
+              <div class="logo-avatar" style="background:rgba(239,68,68,0.15); color:#EF4444;">GE</div>
+              <div>
+                <p class="logo-name">Gatineau Electric</p>
+                <p class="logo-cat">Electrician</p>
+              </div>
+            </div>
+
+            <div class="logo-tile" role="listitem">
+              <div class="logo-avatar" style="background:rgba(16,185,129,0.15); color:#10B981;">VL</div>
+              <div>
+                <p class="logo-name">Valley Landscaping</p>
+                <p class="logo-cat">Landscaping</p>
+              </div>
+            </div>
+
+            <div class="logo-tile" role="listitem">
+              <div class="logo-avatar" style="background:rgba(245,158,11,0.15); color:#F59E0B;">FA</div>
+              <div>
+                <p class="logo-name">FreshAir HVAC</p>
+                <p class="logo-cat">HVAC</p>
+              </div>
+            </div>
+
+            <div class="logo-tile" role="listitem">
+              <div class="logo-avatar" style="background:rgba(236,72,153,0.15); color:#EC4899;">BR</div>
+              <div>
+                <p class="logo-name">Brush &amp; Roll Co.</p>
+                <p class="logo-cat">Painting</p>
+              </div>
+            </div>
+
+            <div class="logo-tile" role="listitem">
+              <div class="logo-avatar" style="background:rgba(59,130,246,0.15); color:#3B82F6;">DK</div>
+              <div>
+                <p class="logo-name">DrainKing Ottawa</p>
+                <p class="logo-cat">Plumbing</p>
+              </div>
+            </div>
+
+            <div class="logo-tile" role="listitem">
+              <div class="logo-avatar" style="background:rgba(139,92,246,0.15); color:#8B5CF6;">SL</div>
+              <div>
+                <p class="logo-name">SkyLine Roofing</p>
+                <p class="logo-cat">Roofing</p>
+              </div>
+            </div>
+
+            <div class="logo-tile" role="listitem">
+              <div class="logo-avatar" style="background:rgba(16,185,129,0.15); color:#10B981;">EC</div>
+              <div>
+                <p class="logo-name">EcoClean NCR</p>
+                <p class="logo-cat">Cleaning</p>
+              </div>
+            </div>
+
+            <div class="logo-tile" role="listitem">
+              <div class="logo-avatar" style="background:rgba(239,68,68,0.15); color:#EF4444;">WU</div>
+              <div>
+                <p class="logo-name">Watts Up Electric</p>
+                <p class="logo-cat">Electrician</p>
+              </div>
+            </div>
+
+            <div class="logo-tile" role="listitem">
+              <div class="logo-avatar" style="background:rgba(16,185,129,0.15); color:#10B981;">GS</div>
+              <div>
+                <p class="logo-name">GreenScape Pro</p>
+                <p class="logo-cat">Landscaping</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ── CTA ── -->
+    <section class="cta-section" aria-labelledby="cta-heading">
+      <div class="container">
+        <h2 id="cta-heading">Are You a Tradesperson?</h2>
+        <p>List your business on TradeConnect and reach thousands of homeowners in your area looking for your services.</p>
+        <div class="cta-buttons">
+          <button class="btn btn-primary btn-lg">List Your Business — It's Free</button>
+          <button class="btn btn-outline btn-lg">Learn More</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══════════════ FOOTER ══════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <span class="footer-logo">TradeConnect</span>
+      <nav class="footer-links" aria-label="Footer links">
+        <a href="#">About</a>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Contact</a>
+        <a href="#">List Your Business</a>
+      </nav>
+      <p class="footer-copy">© 2026 TradeConnect · Ottawa-Gatineau Region</p>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+
+</body>
+</html>

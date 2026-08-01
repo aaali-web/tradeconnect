@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Search Results — TradeConnect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/search.css" />
+</head>
+<body>
+
+  <!-- ══════════════ NAVBAR ══════════════ -->
+  <header>
+    <nav class="navbar" aria-label="Main navigation">
+      <div class="container">
+        <a href="index.html" class="nav-logo" aria-label="TradeConnect home">
+          TradeConnect
+          <span class="badge">CA</span>
+        </a>
+        <div class="nav-search" role="search">
+          <div class="input-wrap">
+            <span class="icon" aria-hidden="true">🔍</span>
+            <input type="search" id="nav-service-input" placeholder="Plumber, HVAC, Roofer..." aria-label="Search for a trade" />
+          </div>
+          <div class="input-wrap">
+            <span class="icon" aria-hidden="true">📍</span>
+            <input type="text" id="nav-location-input" placeholder="City or postal code" aria-label="Your location" />
+          </div>
+          <button class="btn btn-primary" id="nav-search-btn">Search</button>
+        </div>
+        <div class="nav-actions">
+          <button class="btn btn-ghost" onclick="window.location.href='search.html'">Browse All</button>
+          <button class="btn btn-primary">List Your Business</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="search-layout">
+
+      <!-- ══════════════ SIDEBAR FILTERS ══════════════ -->
+      <aside class="filters-sidebar" aria-label="Filter results">
+
+        <div class="filter-header">
+          <h2>Filters</h2>
+          <button class="clear-filters-btn" id="clear-filters">Clear all</button>
+        </div>
+
+        <!-- Category -->
+        <div class="filter-group">
+          <h3 class="filter-label">Category</h3>
+          <div class="filter-options">
+            <label class="filter-check">
+              <input type="radio" name="category" value="all" checked /> All Trades
+            </label>
+            <label class="filter-check">
+              <input type="radio" name="category" value="Plumbing" /> 💧 Plumbing
+            </label>
+            <label class="filter-check">
+              <input type="radio" name="category" value="Roofing" /> 🏠 Roofing
+            </label>
+            <label class="filter-check">
+              <input type="radio" name="category" value="HVAC" /> 🌡️ HVAC
+            </label>
+            <label class="filter-check">
+              <input type="radio" name="category" value="Cleaning" /> ✨ Cleaning
+            </label>
+            <label class="filter-check">
+              <input type="radio" name="category" value="Electrician" /> ⚡ Electrician
+            </label>
+            <label class="filter-check">
+              <input type="radio" name="category" value="Painting" /> 🎨 Painting
+            </label>
+            <label class="filter-check">
+              <input type="radio" name="category" value="Landscaping" /> 🌿 Landscaping
+            </label>
+          </div>
+        </div>
+
+        <!-- Availability -->
+        <div class="filter-group">
+          <h3 class="filter-label">Availability</h3>
+          <div class="filter-options">
+            <label class="filter-check">
+              <input type="radio" name="availability" value="all" checked /> All
+            </label>
+            <label class="filter-check">
+              <input type="radio" name="availability" value="available" /> Available Now
+            </label>
+          </div>
+        </div>
+
+        <!-- Minimum Rating -->
+        <div class="filter-group">
+          <h3 class="filter-label">Minimum Rating</h3>
+          <div class="filter-options">
+            <label class="filter-check">
+              <input type="radio" name="rating" value="0" checked /> Any rating
+            </label>
+            <label class="filter-check">
+              <input type="radio" name="rating" value="4" /> 4.0 ★ and up
+            </label>
+            <label class="filter-check">
+              <input type="radio" name="rating" value="4.5" /> 4.5 ★ and up
+            </label>
+            <label class="filter-check">
+              <input type="radio" name="rating" value="4.8" /> 4.8 ★ and up
+            </label>
+          </div>
+        </div>
+
+        <!-- Verified Only -->
+        <div class="filter-group">
+          <h3 class="filter-label">Other</h3>
+          <div class="filter-options">
+            <label class="filter-check">
+              <input type="checkbox" id="verified-only" /> Verified only
+            </label>
+            <label class="filter-check">
+              <input type="checkbox" id="emergency-only" /> Offers emergency service
+            </label>
+          </div>
+        </div>
+
+      </aside>
+
+      <!-- ══════════════ RESULTS AREA ══════════════ -->
+      <div class="results-area">
+
+        <!-- Results header -->
+        <div class="results-header">
+          <div class="results-meta">
+            <span class="results-count" id="results-count">15 professionals found</span>
+            <span class="results-location" id="results-location">near Ottawa, ON</span>
+          </div>
+          <div class="results-sort">
+            <label for="sort-select" style="font-size:13px; color:var(--text-2);">Sort by:</label>
+            <select id="sort-select" class="sort-select">
+              <option value="rating">Highest Rated</option>
+              <option value="reviews">Most Reviews</option>
+              <option value="available">Available First</option>
+              <option value="name">Name A–Z</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Active filter tags -->
+        <div class="active-filters" id="active-filters"></div>
+
+        <!-- Results grid -->
+        <div class="results-grid" id="results-grid">
+          <!-- Populated by JS -->
+        </div>
+
+        <!-- Empty state -->
+        <div class="empty-state" id="empty-state" style="display:none;">
+          <span class="empty-icon">🔍</span>
+          <h3>No results found</h3>
+          <p>Try adjusting your filters or searching a different location.</p>
+          <button class="btn btn-primary" id="reset-empty">Clear Filters</button>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- ══════════════ FOOTER ══════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <span class="footer-logo">TradeConnect</span>
+      <nav class="footer-links" aria-label="Footer links">
+        <a href="#">About</a>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Contact</a>
+        <a href="#">List Your Business</a>
+      </nav>
+      <p class="footer-copy">© 2026 TradeConnect · Ottawa-Gatineau Region</p>
+    </div>
+  </footer>
+
+  <script src="js/search.js"></script>
+</body>
+</html>
